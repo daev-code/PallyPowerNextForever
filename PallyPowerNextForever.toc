@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: PallyPower Next Blessing
+## Notes: One button (or key) that casts the next missing blessing from your Aegis: RallyPower assignments: Greater Blessings first, then individual overrides.
+## Version: 1.0.0
+## Author: daev-code
+## X-Website: https://github.com/daev-code/PallyPowerNextForever
+## Dependencies: Aegis_RallyPower
+## SavedVariablesPerCharacter: PPNext_Settings
+PallyPowerNextForever.lua

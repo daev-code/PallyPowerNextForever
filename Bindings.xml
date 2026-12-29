@@ -1,0 +1,4 @@
+<Bindings>
+	<Binding name="CLICK PPNextButton:LeftButton" category="ADDONS" header="PPNEXT" />
+	<Binding name="CLICK PPNextButton:RightButton" category="ADDONS" />
+</Bindings>
