@@ -87,8 +87,10 @@ for it. Never write it into this repo (it's public).
 1. Update `README.md` for any user-visible change (settings, clicks, behaviour) and this file
    for internals (hooks, stored values, timing). Don't repeat one in the other.
 2. Keep the header comment in the `.lua` in sync with what the code does.
-3. There are no automated tests: verify in game (`/reload`, and a full relog when
-   SavedVariables or the `.toc` changed). Say in the report what wasn't tested.
+3. This repo has no tests of its own, but the Forever port of RallyPower we keep in a repo of its
+   own does: with both repos next to each other, its `tests/test_rallypower.py` also loads this addon.
+   Run it, then verify in game (`/reload`, and a full relog when SavedVariables or the `.toc`
+   changed). Say in the report what wasn't tested.
 4. Copy the changed files into the game folder and test there, then commit code and docs
    together.
 5. Don't commit scratch notes, logs or downloaded third-party files. The repo is public:
