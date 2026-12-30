@@ -3,7 +3,8 @@
 One button, or one key, for
 [Aegis: RallyPower](https://github.com/Torchlite-bit/Aegis_RallyPower) that casts the next
 blessing you still owe from your assignments, one per click. For the WoW Forever client
-(Interface 16001) with a Forever port of RallyPower. Playing on WoW 1.12? Use
+(Interface 16001) with a Forever port of RallyPower. Not tested on Blizzard's servers.
+Playing on WoW 1.12? Use
 [PallyPowerNext](https://github.com/daev-code/PallyPowerNext) instead.
 
 It works through your list in this order: your aura and Righteous Fury, then Greater
