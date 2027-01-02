@@ -1,8 +1,8 @@
 # AGENTS.md - PallyPowerNextForever
 
 The WoW Forever version of [PallyPowerNext](https://github.com/daev-code/PallyPowerNext), which
-is for WoW 1.12 and lives in its own repo. It extends a Forever port of
-[Aegis: RallyPower](https://github.com/Torchlite-bit/Aegis_RallyPower). What it does for players
+is for WoW 1.12 and lives in its own repo. It extends the Forever port of
+[Aegis: RallyPower](https://github.com/daev-code/Aegis_RallyPower-Forever). What it does for players
 (clicks, combat, settings) is in `README.md`; this file covers internals and how to work on it.
 
 Files: `PallyPowerNextForever.toc`, `PallyPowerNextForever.lua`, `Bindings.xml` (loaded by the
